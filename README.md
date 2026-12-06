@@ -2,7 +2,7 @@
 
 * `a3-BiLSTM.py`:  implementation of a bidirectional LSTM network for the task of segmenting compound words in German
 	* Cast as a sequence labeling task using BI(O) tagging
-    * For example: the input ***immunreaktion*** would predict ***immun reaktion***
+    * For example: the input ***bildschirmauflösung*** would predict ***bild schirm auflösung***
 
 * `a4-transformer`: training an encoder-decoder transformer model using OpenNMT for the task of phoneme conversion (G2P)
   * For example: the input ***language*** would predict	***læŋɡwɪd͡ʒ***
